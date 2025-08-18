@@ -1,0 +1,28 @@
+#main-container {
+    padding: 1;
+}
+
+.label {
+    margin-top: 1;
+}
+
+.input-area {
+    height: 10;
+    border: solid #cccccc;
+}
+
+#start-symbol-input, #input-string {
+    width: 100%;
+}
+
+#classify-button, #parse-button {
+    margin-top: 1;
+    width: 100%;
+}
+
+.results-box {
+    margin-top: 1;
+    padding: 1;
+    border: solid #cccccc;
+    height: 5;
+}

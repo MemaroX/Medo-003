@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: CompilerDesignTasks
+Version: 0.1.0
+Summary: A parser for analyzing and using formal grammars.
+Author-email: Gemini <gemini@google.com>
+License-Expression: MIT
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: textual==0.58.0
+Requires-Dist: rich==13.7.1
+Dynamic: license-file
+
+# CompilerDesignTasks
+
+A parser that analyzes a given grammar to determine if it is simple, quasi-simple, or LL(1). It can also parse input strings based on the provided grammar.
